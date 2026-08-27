@@ -2,9 +2,9 @@ import { useEffect, useRef, useState } from 'react';
 import Story from './Story';
 
 const CREST_URL = 'https://cdn.jsdelivr.net/gh/maulikoff-bit/tt-frames@main/crest.svg';
-const WHATSAPP = 'https://wa.me/91XXXXXXXXXX';
-const PHONE = 'tel:+91XXXXXXXXXX';
-const INSTAGRAM = 'https://instagram.com/tashesandtousles';
+const WHATSAPP = 'https://wa.me/919624766646';
+const PHONE = 'tel:+919624766646';
+const INSTAGRAM = 'https://www.instagram.com/tashes_tousles_salon';
 
 const C = { ink:'#0A0908', bone:'#F4EFE8', gold:'#C9A04E', copper:'#C9873F' };
 const serif = '"Instrument Serif", serif';
@@ -219,6 +219,10 @@ function Book(){
         letterSpacing:'-0.03em',lineHeight:0.9,margin:'0 0 2.5rem 0'}}>
         Book your chair
       </h2>
+      <div style={{font:`400 0.9rem ${sans}`,color:C.bone,opacity:0.6,
+        marginBottom:'1.6rem'}}>
+        <span style={{color:C.gold}}>★ 4.5</span> · 623 Google reviews
+      </div>
       <div style={{display:'grid',gap:'0.9rem',maxWidth:420,marginBottom:'4rem'}}>
         <a href={WHATSAPP} target="_blank" rel="noreferrer"
           style={{...btn,background:C.gold,color:C.ink}}>WhatsApp us</a>
@@ -229,12 +233,18 @@ function Book(){
         <div>
           <div style={{color:C.copper,fontSize:'0.7rem',letterSpacing:'0.22em',
             textTransform:'uppercase',marginBottom:'0.7rem'}}>Where</div>
-          <div style={{opacity:0.78}}>[Street address]<br/>Ahmedabad, Gujarat</div>
+          <a href="https://maps.app.goo.gl/2EBYvzkmJsSH3CGQ8" target="_blank" rel="noreferrer"
+            style={{opacity:0.78,color:C.bone,textDecoration:'none',display:'block'}}>
+            A-101, Krishna Height<br/>
+            Opp. Ganesh Genesis<br/>
+            100ft. Jagatpur Road, Gota<br/>
+            Ahmedabad 382470
+          </a>
         </div>
         <div>
           <div style={{color:C.copper,fontSize:'0.7rem',letterSpacing:'0.22em',
             textTransform:'uppercase',marginBottom:'0.7rem'}}>Hours</div>
-          <div style={{opacity:0.78}}>Mon – Sun<br/>[10:00 – 20:00]</div>
+          <div style={{opacity:0.78}}>Every day<br/>10:30 – 21:00</div>
         </div>
         <div>
           <div style={{color:C.copper,fontSize:'0.7rem',letterSpacing:'0.22em',
